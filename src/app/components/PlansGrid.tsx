@@ -99,6 +99,7 @@ export default function PlansGrid() {
           768: { slidesPerView: 2, spaceBetween: 10 },
           1024: { slidesPerView: 3, spaceBetween: 10 },
           1300: { slidesPerView: 4, spaceBetween: 5 },
+          1500: { slidesPerView: 5, spaceBetween: 5 },
         }}
       className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
         {plans.map((plan, i) => (

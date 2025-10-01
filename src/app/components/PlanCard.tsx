@@ -91,7 +91,7 @@ export default function PlanCard({
       
       <div className="grid gap-6 grid-cols-2 mt-4 pt-6 border-t border-gray-300 card-footer">
         <a href="#" className="text-xs pt-2">What You get</a>
-        <button className="border-pink-400 border text-pink-400 hover:text-white py-2 rounded-lg hover:bg-pink-600">
+        <button className="border-pink-400 border text-pink-400 hover:text-white py-1 rounded-md hover:bg-pink-600">
             Select
         </button>
       </div>
