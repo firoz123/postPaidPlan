@@ -69,12 +69,27 @@ const plans = [
     title: "Power Plan 500",
     price: 500,
     duration: "For 12 months",
-    data:{ current: "500 GB", old: "300 GB", label: "Double National Data"},
+    data:{ current: "500 GB", old: "250 GB", label: "Double National Data"},
     minutes: { value: "2024", label: "Flexi minutes" },
     benefits: [
       "1020 Flexi minutes",
       "50GB National Data",
       "25GB WiFi UAE",
+      "Amazon Prime Included"
+    ],
+    limitedOffer: "Limited time offer",
+    extraOffer: "The Entertainer on us for 12 months",
+  },
+  {
+    title: "Power Plan 700",
+    price: 700,
+    duration: "For 12 months",
+    data:{ current: "750 GB", old: "350 GB", label: "Double National Data"},
+    minutes: { value: "3036", label: "Flexi minutes" },
+    benefits: [
+      "3036 Flexi minutes",
+      "700GB National Data",
+      "250GB WiFi UAE",
       "Amazon Prime Included"
     ],
     limitedOffer: "Limited time offer",
